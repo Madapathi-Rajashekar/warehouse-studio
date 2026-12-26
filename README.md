@@ -32,7 +32,15 @@ The app also includes layout checks, a searchable equipment library, undo and re
 
 ## Screenshots
 
-Screenshots are not included yet. A real 2D view was visually checked during preparation, but the image could not be saved into the repository from the browser capture session. Capture the 2D Design and 3D Design views before presenting this as a finished portfolio. The in-app tour/video recording and print-at-scale paths are also not verified in this publication pass.
+The screenshots below use the included Northgate demo warehouse, an invented planning scenario.
+
+**2D floor plan**
+
+![Warehouse Design Tool 2D floor plan](screenshots/warehouse-2d.png)
+
+**3D warehouse view**
+
+![Warehouse Design Tool 3D warehouse view](screenshots/warehouse-3d.png)
 
 ## How the estimates work
 
